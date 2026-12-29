@@ -68,6 +68,11 @@ server/
 *info
 chatlab-format.md
 *.bak
+*.bak-expiry
+*.bak-expiry-*
+*.bak-1008
+*.bak-1008-*
+.native-bak/
 AGENTS.md
 AGENT.md
 .claude/
